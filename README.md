@@ -15,14 +15,22 @@ This is my emotion detection model. Basically, what it does is detect what emoti
 
 The model will be detecting which emotion you may be feeling based on the emotions listed above. 
 
-If you would like to try it out, then open the following link: 
+If you would like to try it out, then open the following link: https://md-46105.github.io/Emotion_Detection_Model/website/
 
 Keep in mind, this model will be running on whichever device you are currently using. So, ideally, it would be preferable to use this with a computer rather than a phone.
 
 ## How this works
 So, I used a yolo model (yolov8n) as my baseline object deteciton model. Then, I trained it on a kaggle dataset called 9 Facial Expressions for YOLO. I trained this on Kaggle for 153 epochs (the free time limit ended then, it was originally supposed to run for 200). I primarly used python for this (and a little bit of yaml to configure the data.yaml file). I like pytorch since it feels more organized, so that's what you'll primarily see throughout this project.
 
+An image of training with kaggle:
+![alt text](image.png)
+
+You can also check more about results in runs\detect\ labels.jpg , results.csv , train_batch0.jpg , train_batch1.jpg , train_batch2.jpg. 
+
 Then, I made a website so that this can be run interactively. I customised it css and added more features with javascript. Then, I loaded the model after converting it to the onnx format. Sorry for adding that much blue to the website (its my favorite color and I have it everywhere - kinda childish tbh).
+
+Me in the middle of building my website:
+![alt text](image-1.png)
 
 ## AI Use
 
